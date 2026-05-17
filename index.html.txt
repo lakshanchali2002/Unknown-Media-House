@@ -1,0 +1,848 @@
+
+# Create the complete website structure with separate HTML, CSS, and JS files
+
+# HTML File
+html_content = '''<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Unknown Media House - Premium Graphic Design, Branding, Video Editing, and Digital Marketing Agency. Creative designs that build your brand.">
+    <meta name="keywords" content="graphic design, branding, logo design, video editing, digital marketing, social media, motion graphics, web design">
+    <meta name="author" content="Unknown Media House">
+    <title>Unknown Media House | Creative Design Agency</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <div class="loader-text">Unknown Media House</div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Cursor Glow -->
+    <div id="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">UMH</span>
+                <span class="logo-text">Unknown Media House</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#why-us" class="nav-link">Why Us</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div id="particles-canvas"></div>
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-sparkles"></i>
+                <span>Premium Creative Agency</span>
+            </div>
+            
+            <h1 class="hero-title">
+                <span class="title-line">Creative Designs</span>
+                <span class="title-line">That Build Your</span>
+                <span class="title-line gradient-text">Brand</span>
+            </h1>
+            
+            <p class="hero-subtitle">
+                We craft stunning visuals, powerful brands, and engaging digital experiences. 
+                From graphic design and logo creation to social media mastery, video editing, 
+                and strategic digital marketing — we transform your vision into reality.
+            </p>
+            
+            <div class="hero-cta">
+                <a href="#portfolio" class="btn btn-primary">
+                    <span>View Portfolio</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <span>Contact Us</span>
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="500">0</span>
+                    <span class="stat-label">Projects Completed</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="150">0</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="8">0</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">About Us</span>
+                <h2 class="section-title">We Are <span class="gradient-text">Unknown Media House</span></h2>
+                <p class="section-subtitle">Where creativity meets innovation</p>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="image-placeholder">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="image-glow"></div>
+                    </div>
+                    <div class="experience-badge">
+                        <span class="exp-number">8+</span>
+                        <span class="exp-text">Years of<br>Excellence</span>
+                    </div>
+                </div>
+                
+                <div class="about-content">
+                    <h3 class="about-heading">Transforming Ideas Into Visual Masterpieces</h3>
+                    <p class="about-text">
+                        At Unknown Media House, we believe every brand has a unique story waiting to be told. 
+                        Our team of passionate designers, strategists, and creative thinkers work tirelessly 
+                        to craft digital experiences that captivate, engage, and convert.
+                    </p>
+                    <p class="about-text">
+                        From startups to established enterprises, we partner with businesses worldwide to deliver 
+                        cutting-edge design solutions, innovative branding strategies, and results-driven digital 
+                        marketing campaigns that set you apart from the competition.
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Creative Innovation</h4>
+                                <p>Pushing boundaries with fresh, original concepts</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Strategic Branding</h4>
+                                <p>Building brands that resonate and endure</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Digital Excellence</h4>
+                                <p>Professional solutions for the modern world</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Start Your Project</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Services</span>
+                <h2 class="section-title">What We <span class="gradient-text">Offer</span></h2>
+                <p class="section-subtitle">Comprehensive creative solutions for your brand</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" data-service="graphic">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3 class="service-title">Graphic Design</h3>
+                    <p class="service-desc">Stunning visuals, posters, flyers, brochures, and marketing materials that capture attention and communicate your message effectively.</p>
+                    <div class="service-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-service="logo">
+                    <div class="service-icon">
+                        <i class="fas fa-fingerprint"></i>
+                    </div>
+                    <h3 class="service-title">Logo Design</h3>
+                    <p class="service-desc">Unique, memorable logos and complete brand identity systems that establish instant recognition and trust.</p>
+                    <div class="service-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-service="social">
+                    <div class="service-icon">
+                        <i class="fas fa-share-nodes"></i>
+                    </div>
+                    <h3 class="service-title">Social Media Design</h3>
+                    <p class="service-desc">Eye-catching posts, stories, banners, and content calendars designed to boost engagement and grow your audience.</p>
+                    <div class="service-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-service="video">
+                    <div class="service-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3 class="service-title">Video Editing</h3>
+                    <p class="service-desc">Professional video production, editing, color grading, and post-production services for commercials, reels, and content.</p>
+                    <div class="service-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-service="branding">
+                    <div class="service-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3 class="service-title">Branding</h3>
+                    <p class="service-desc">Complete brand strategy, visual identity, brand guidelines, and positioning that creates lasting impressions.</p>
+                    <div class="service-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-service="motion">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="service-title">Motion Graphics</h3>
+                    <p class="service-desc">Dynamic animations, explainer videos, animated logos, and visual effects that bring your brand to life.</p>
+                    <div class="service-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-service="web">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="service-title">Web Design</h3>
+                    <p class="service-desc">Modern, responsive websites and landing pages with exceptional user experience and conversion-focused design.</p>
+                    <div class="service-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-service="marketing">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="service-title">Digital Marketing</h3>
+                    <p class="service-desc">Strategic SEO, PPC, social media marketing, and content strategies that drive traffic, leads, and sales.</p>
+                    <div class="service-hover">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Work</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Portfolio</span></h2>
+                <p class="section-subtitle">Explore our latest creative projects</p>
+            </div>
+            
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="digital">Digital</button>
+                <button class="filter-btn" data-filter="video">Video</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="branding">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder branding-bg">
+                            <i class="fas fa-crown"></i>
+                            <span>Luxury Brand Identity</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Luxury Brand Identity</h3>
+                        <p>Complete branding package for premium fashion label</p>
+                        <button class="view-project" data-project="1">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder design-bg">
+                            <i class="fas fa-palette"></i>
+                            <span>Creative Poster Series</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Creative Poster Series</h3>
+                        <p>Artistic promotional materials for music festival</p>
+                        <button class="view-project" data-project="2">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="digital">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder digital-bg">
+                            <i class="fas fa-mobile-screen"></i>
+                            <span>Social Media Campaign</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Social Media Campaign</h3>
+                        <p>Instagram strategy for tech startup launch</p>
+                        <button class="view-project" data-project="3">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="video">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder video-bg">
+                            <i class="fas fa-film"></i>
+                            <span>Product Commercial</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Product Commercial</h3>
+                        <p>High-end product video for cosmetics brand</p>
+                        <button class="view-project" data-project="4">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="branding">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder branding-bg-2">
+                            <i class="fas fa-fingerprint"></i>
+                            <span>Tech Startup Logo</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Tech Startup Logo</h3>
+                        <p>Modern identity for AI-powered SaaS platform</p>
+                        <button class="view-project" data-project="5">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder design-bg-2">
+                            <i class="fas fa-book-open"></i>
+                            <span>Editorial Design</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Editorial Design</h3>
+                        <p>Magazine layout and typography exploration</p>
+                        <button class="view-project" data-project="6">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Modal -->
+    <div id="portfolio-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <div class="modal-placeholder" id="modal-image-content">
+                        <i class="fas fa-image"></i>
+                    </div>
+                </div>
+                <div class="modal-info">
+                    <h3 id="modal-title">Project Title</h3>
+                    <p id="modal-desc">Project description goes here.</p>
+                    <div class="modal-tags">
+                        <span class="tag">Branding</span>
+                        <span class="tag">Design</span>
+                        <span class="tag">Strategy</span>
+                    </div>
+                    <a href="#contact" class="btn btn-primary modal-btn">
+                        <span>Start Similar Project</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="why-us">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Why Choose Us</span>
+                <h2 class="section-title">The <span class="gradient-text">Unknown</span> Advantage</h2>
+                <p class="section-subtitle">Numbers that speak for themselves</p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="stat-number-large" data-target="500">0</div>
+                    <div class="stat-suffix">+</div>
+                    <h3 class="stat-title">Projects Completed</h3>
+                    <p class="stat-desc">Successfully delivered creative solutions across industries</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-number-large" data-target="150">0</div>
+                    <div class="stat-suffix">+</div>
+                    <h3 class="stat-title">Happy Clients</h3>
+                    <p class="stat-desc">Trusted by businesses worldwide for creative excellence</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-number-large" data-target="99">0</div>
+                    <div class="stat-suffix">%</div>
+                    <h3 class="stat-title">On-Time Delivery</h3>
+                    <p class="stat-desc">We respect deadlines and deliver quality work promptly</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="stat-number-large" data-target="98">0</div>
+                    <div class="stat-suffix">%</div>
+                    <h3 class="stat-title">Client Satisfaction</h3>
+                    <p class="stat-desc">Our clients love working with us and keep coming back</p>
+                </div>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-number">01</div>
+                    <h3>Professional Quality</h3>
+                    <p>Industry-standard designs crafted by experienced professionals with attention to every detail.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">02</div>
+                    <h3>Fast Delivery</h3>
+                    <p>Quick turnaround times without compromising on quality. We value your time as much as ours.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">03</div>
+                    <h3>Creative Concepts</h3>
+                    <p>Original, innovative ideas that break the mold and set your brand apart from competitors.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">04</div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock assistance and revisions to ensure your complete satisfaction.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Testimonials</span>
+                <h2 class="section-title">Client <span class="gradient-text">Stories</span></h2>
+                <p class="section-subtitle">What our clients say about us</p>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonials-track">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Unknown Media House transformed our brand completely. Their creative vision and attention to detail exceeded all our expectations. The new logo and branding materials have significantly boosted our market presence."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <span>SK</span>
+                            </div>
+                            <div class="author-info">
+                                <h4>Sarah Kensington</h4>
+                                <p>CEO, Luxe Fashion</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Working with Unknown Media House was an absolute pleasure. They understood our vision from day one and delivered a stunning website that perfectly captures our brand essence. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <span>MR</span>
+                            </div>
+                            <div class="author-info">
+                                <h4>Michael Rodriguez</h4>
+                                <p>Founder, TechNova</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The social media designs they created for our campaign were phenomenal. Engagement increased by 300% and our follower count doubled in just two months. Truly exceptional work!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <span>EP</span>
+                            </div>
+                            <div class="author-info">
+                                <h4>Emily Parker</h4>
+                                <p>Marketing Director, Bloom Co.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Their video editing team is world-class. They took our raw footage and turned it into a cinematic masterpiece that won us multiple industry awards. Best investment we've made."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <span>JC</span>
+                            </div>
+                            <div class="author-info">
+                                <h4>James Chen</h4>
+                                <p>Creative Director, Vision Studios</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonials-nav">
+                    <button class="testimonial-prev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="testimonials-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="testimonial-next">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Get In Touch</span>
+                <h2 class="section-title">Let's Create <span class="gradient-text">Together</span></h2>
+                <p class="section-subtitle">Ready to start your next project?</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p>Have a project in mind? We'd love to hear from you. Reach out and let's discuss how we can bring your vision to life.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <a href="mailto:hello@unknownmedia.house">hello@unknownmedia.house</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <a href="tel:+1234567890">+1 (234) 567-890</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-location-dot"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Location</h4>
+                                <span>Creative District, Design City, DC 10001</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Dribbble">
+                                <i class="fab fa-dribbble"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Behance">
+                                <i class="fab fa-behance"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/1234567890" class="whatsapp-btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Chat on WhatsApp</span>
+                    </a>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                            <i class="fas fa-user"></i>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required placeholder=" ">
+                            <label for="email">Email Address</label>
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="service" name="service" required>
+                                <option value="" disabled selected>Select Service</option>
+                                <option value="graphic">Graphic Design</option>
+                                <option value="logo">Logo Design</option>
+                                <option value="social">Social Media Design</option>
+                                <option value="video">Video Editing</option>
+                                <option value="branding">Branding</option>
+                                <option value="motion">Motion Graphics</option>
+                                <option value="web">Web Design</option>
+                                <option value="marketing">Digital Marketing</option>
+                            </select>
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                            <label for="message">Your Message</label>
+                            <i class="fas fa-comment"></i>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <span>Google Maps Integration</span>
+                    <p>Creative District, Design City</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#home" class="footer-logo">
+                            <span class="logo-icon">UMH</span>
+                            <span class="logo-text">Unknown Media House</span>
+                        </a>
+                        <p>Transforming brands through creative excellence. We design experiences that inspire, engage, and deliver results.</p>
+                        <div class="footer-social">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#portfolio">Portfolio</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#services">Graphic Design</a></li>
+                            <li><a href="#services">Logo Design</a></li>
+                            <li><a href="#services">Video Editing</a></li>
+                            <li><a href="#services">Branding</a></li>
+                            <li><a href="#services">Digital Marketing</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-newsletter">
+                        <h4>Newsletter</h4>
+                        <p>Subscribe for creative insights and updates.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your email" required>
+                            <button type="submit">
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Unknown Media House. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>'''
+
+# Save HTML file
+with open('/mnt/agents/output/index.html', 'w', encoding='utf-8') as f:
+    f.write(html_content)
+
+print("HTML file created successfully!")
+print(f"File size: {len(html_content)} characters")
